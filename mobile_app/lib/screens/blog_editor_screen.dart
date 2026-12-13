@@ -5,7 +5,6 @@ import 'package:image_picker/image_picker.dart';
 import '../models/blog.dart';
 import '../services/api_service.dart';
 import '../theme/app_theme.dart';
-
 class BlogEditorScreen extends StatefulWidget {
   final Blog? existing; // null = creating a new post
   const BlogEditorScreen({super.key, this.existing});
