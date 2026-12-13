@@ -27,7 +27,6 @@ class _BlogEditorScreenState extends State<BlogEditorScreen> {
   bool _uploadingImage = false;
   bool _saving = false;
   bool _slugManuallyEdited = false;
-
   bool get _isEditing => widget.existing != null;
   @override
   void initState() {
