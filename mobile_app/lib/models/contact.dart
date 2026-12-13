@@ -1,4 +1,3 @@
-
 class Contact {
   final int row;
   final String contactId;
