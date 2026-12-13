@@ -13,7 +13,6 @@ class AppShell extends StatefulWidget {
 class _AppShellState extends State<AppShell> {
   int _index = 0;
   void _navigateToTab(int tabIndex) => setState(() => _index = tabIndex);
-
   @override
   void initState() {
     super.initState();
