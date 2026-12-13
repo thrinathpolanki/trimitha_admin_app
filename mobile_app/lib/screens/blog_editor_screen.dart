@@ -21,7 +21,6 @@ class _BlogEditorScreenState extends State<BlogEditorScreen> {
   late final TextEditingController _seoController;
   late final TextEditingController _metaController;
   late final TextEditingController _authorController;
-
   String _status = 'Draft';
   bool _featured = false;
   String _imageUrl = '';
