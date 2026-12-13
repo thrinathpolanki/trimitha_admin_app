@@ -109,7 +109,6 @@ class _BlogEditorScreenState extends State<BlogEditorScreen> {
     if (!_formKey.currentState!.validate()) return;
 
     setState(() => _saving = true);
-
     final data = <String, dynamic>{
       'title': _titleController.text.trim(),
       'category': _categoryController.text.trim(),
