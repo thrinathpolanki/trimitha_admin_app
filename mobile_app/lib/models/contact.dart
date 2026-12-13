@@ -51,7 +51,6 @@ class Contact {
     );
   }
   bool get isUnread => status == 'Unread';
-
   Contact copyWith({String? status, bool? starred, String? notes}) {
     return Contact(
       row: row,
