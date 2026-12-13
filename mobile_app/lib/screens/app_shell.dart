@@ -16,7 +16,6 @@ class _AppShellState extends State<AppShell> {
   @override
   void initState() {
     super.initState();
-    // Now that we're logged in, start checking for new submissions.
     NotificationService.instance.startPolling();
   }
 
