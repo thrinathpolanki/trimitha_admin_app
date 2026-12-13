@@ -1,5 +1,4 @@
-/// Represents one row from the Blogs sheet, as seen by the admin app
-/// (includes Drafts/Archived, unlike the public website).
+
 class Blog {
   final int row;
   final String blogId;
