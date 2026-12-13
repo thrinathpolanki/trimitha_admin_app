@@ -105,7 +105,6 @@ class _BlogEditorScreenState extends State<BlogEditorScreen> {
       if (mounted) setState(() => _uploadingImage = false);
     }
   }
-
   Future<void> _save({required String statusOverride}) async {
     if (!_formKey.currentState!.validate()) return;
 
