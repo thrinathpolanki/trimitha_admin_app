@@ -7,7 +7,6 @@ import 'notifications_screen.dart';
 import 'settings_screen.dart';
 class AppShell extends StatefulWidget {
   const AppShell({super.key});
-
   @override
   State<AppShell> createState() => _AppShellState();
 }
