@@ -6,7 +6,7 @@ class Contact {
   final String subject;
   final String message;
   final String source;
-  final String status; // 'Unread' | 'Read' | 'Deleted'
+  final String status;
   final bool starred;
   final String notes;
   final DateTime? timestamp;
