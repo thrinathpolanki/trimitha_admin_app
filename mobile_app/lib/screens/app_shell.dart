@@ -18,7 +18,6 @@ class _AppShellState extends State<AppShell> {
     super.initState();
     NotificationService.instance.startPolling();
   }
-
   @override
   void dispose() {
     NotificationService.instance.stopPolling();
