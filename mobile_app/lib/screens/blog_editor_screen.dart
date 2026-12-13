@@ -29,7 +29,6 @@ class _BlogEditorScreenState extends State<BlogEditorScreen> {
   bool _slugManuallyEdited = false;
 
   bool get _isEditing => widget.existing != null;
-
   @override
   void initState() {
     super.initState();
