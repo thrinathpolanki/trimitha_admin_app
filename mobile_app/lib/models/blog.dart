@@ -16,7 +16,6 @@ class Blog {
   final bool featured;
   final String seoKeywords;
   final String metaDescription;
-
   Blog({
     required this.row,
     required this.blogId,
