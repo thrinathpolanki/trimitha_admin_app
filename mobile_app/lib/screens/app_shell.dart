@@ -31,7 +31,6 @@ class _AppShellState extends State<AppShell> {
         const NotificationsScreen(),
         const SettingsScreen(),
       ];
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
