@@ -8,7 +8,6 @@ import '../theme/app_theme.dart';
 class BlogEditorScreen extends StatefulWidget {
   final Blog? existing; // null = creating a new post
   const BlogEditorScreen({super.key, this.existing});
-
   @override
   State<BlogEditorScreen> createState() => _BlogEditorScreenState();
 }
