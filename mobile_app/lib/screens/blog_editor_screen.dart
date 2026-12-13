@@ -73,7 +73,6 @@ class _BlogEditorScreenState extends State<BlogEditorScreen> {
     final file = await picker.pickImage(
         source: ImageSource.gallery, imageQuality: 80, maxWidth: 1600);
     if (file == null) return;
-
     setState(() => _uploadingImage = true);
     try {
       final bytes = await File(file.path).readAsBytes();
