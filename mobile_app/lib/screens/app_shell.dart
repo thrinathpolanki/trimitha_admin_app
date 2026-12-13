@@ -6,9 +6,6 @@ import 'blog_management_screen.dart';
 import 'notifications_screen.dart';
 import 'settings_screen.dart';
 
-/// The main app frame after login — a bottom navigation bar with 5
-/// destinations (Home, Forms, Blogs, Notifications, Settings), matching
-/// the reference design. Each tab keeps its own state via IndexedStack.
 class AppShell extends StatefulWidget {
   const AppShell({super.key});
 
