@@ -11,7 +11,6 @@ class Contact {
   final String notes;
   final DateTime? timestamp;
   final String? sheet;
-
   Contact({
     required this.row,
     required this.contactId,
