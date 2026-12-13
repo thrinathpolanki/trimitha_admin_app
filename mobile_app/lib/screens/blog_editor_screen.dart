@@ -13,7 +13,6 @@ class BlogEditorScreen extends StatefulWidget {
 }
 class _BlogEditorScreenState extends State<BlogEditorScreen> {
   final _formKey = GlobalKey<FormState>();
-
   late final TextEditingController _titleController;
   late final TextEditingController _categoryController;
   late final TextEditingController _slugController;
