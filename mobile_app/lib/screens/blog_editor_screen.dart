@@ -12,7 +12,6 @@ class BlogEditorScreen extends StatefulWidget {
   @override
   State<BlogEditorScreen> createState() => _BlogEditorScreenState();
 }
-
 class _BlogEditorScreenState extends State<BlogEditorScreen> {
   final _formKey = GlobalKey<FormState>();
 
