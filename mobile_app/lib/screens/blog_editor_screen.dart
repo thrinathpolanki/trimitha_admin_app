@@ -48,7 +48,6 @@ class _BlogEditorScreenState extends State<BlogEditorScreen> {
     _titleController.addListener(_autoFillSlug);
     _slugController.addListener(() => _slugManuallyEdited = true);
   }
-
   @override
   void dispose() {
     _titleController.dispose();
