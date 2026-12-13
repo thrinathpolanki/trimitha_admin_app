@@ -59,7 +59,6 @@ class _BlogEditorScreenState extends State<BlogEditorScreen> {
     _authorController.dispose();
     super.dispose();
   }
-
   void _autoFillSlug() {
     if (_slugManuallyEdited) return;
     final slug = _titleController.text
