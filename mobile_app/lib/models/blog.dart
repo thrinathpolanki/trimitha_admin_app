@@ -32,7 +32,6 @@ class Blog {
     required this.seoKeywords,
     required this.metaDescription,
   });
-
   factory Blog.fromJson(Map<String, dynamic> json) {
     DateTime? d;
     try {
