@@ -5,7 +5,6 @@ import 'forms_data_screen.dart';
 import 'blog_management_screen.dart';
 import 'notifications_screen.dart';
 import 'settings_screen.dart';
-
 class AppShell extends StatefulWidget {
   const AppShell({super.key});
 
