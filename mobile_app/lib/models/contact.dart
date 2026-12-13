@@ -1,8 +1,4 @@
-/// Represents one row from the Trimitha / Thrinath / Thripura sheets.
-/// `row` is the actual spreadsheet row number — required for update/delete.
-/// `sheet` is only populated when this came from the notifications feed
-/// (which pulls from all three sheets at once); forms_data_screen sets it
-/// separately since it already knows which sheet it's viewing.
+
 class Contact {
   final int row;
   final String contactId;
