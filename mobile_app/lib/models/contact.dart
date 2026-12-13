@@ -50,7 +50,6 @@ class Contact {
       sheet: json['sheet']?.toString(),
     );
   }
-
   bool get isUnread => status == 'Unread';
 
   Contact copyWith({String? status, bool? starred, String? notes}) {
