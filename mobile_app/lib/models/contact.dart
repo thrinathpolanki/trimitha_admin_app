@@ -25,7 +25,6 @@ class Contact {
     required this.timestamp,
     this.sheet,
   });
-
   factory Contact.fromJson(Map<String, dynamic> json) {
     DateTime? ts;
     try {
