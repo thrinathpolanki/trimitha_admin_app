@@ -44,7 +44,6 @@ class _BlogEditorScreenState extends State<BlogEditorScreen> {
     _featured = b?.featured ?? false;
     _imageUrl = b?.image ?? '';
     _slugManuallyEdited = _isEditing; // don't auto-overwrite an existing slug
-
     _titleController.addListener(_autoFillSlug);
     _slugController.addListener(() => _slugManuallyEdited = true);
   }
