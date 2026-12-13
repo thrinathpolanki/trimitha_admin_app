@@ -68,7 +68,6 @@ class _BlogEditorScreenState extends State<BlogEditorScreen> {
         .replaceAll(RegExp(r'\s+'), '-');
     _slugController.text = slug;
   }
-
   Future<void> _pickImage() async {
     final picker = ImagePicker();
     final file = await picker.pickImage(
